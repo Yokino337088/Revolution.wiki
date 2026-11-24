@@ -1,5 +1,7 @@
 [Wiki 首页](https://github.com/Yokino337088/Revolution/wiki/Home)
 
+- 📱 [从手机把游戏帧率传回电脑](https://github.com/Yokino337088/Revolution/wiki/从手机把游戏帧率传回电脑)
+
 - 📦 [RevAsset](https://github.com/Yokino337088/Revolution/wiki/RevAsset)
   - 🧭 [总论](https://github.com/Yokino337088/Revolution/wiki/RevAsset%E6%80%BB%E8%AE%BA)
   - 分论
