@@ -1,5 +1,7 @@
 [Wiki 首页](https://github.com/Yokino337088/Revolution/wiki/Home)
 
+- 🪟 [让图片和控件适配屏幕](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E5%9B%BE%E7%89%87%E5%92%8C%E6%8E%A7%E4%BB%B6%E9%80%82%E9%85%8D%E5%B1%8F%E5%B9%95)
+
 - 📱 [从手机把游戏帧率传回电脑](https://github.com/Yokino337088/Revolution/wiki/从手机把游戏帧率传回电脑)
 
 - 📦 [RevAsset](https://github.com/Yokino337088/Revolution/wiki/RevAsset)
