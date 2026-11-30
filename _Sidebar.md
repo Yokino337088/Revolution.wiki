@@ -1,5 +1,7 @@
 [Wiki 首页](https://github.com/Yokino337088/Revolution/wiki/Home)
 
+- 🎮 [让游戏数据在更新后自动通知和保存](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E6%B8%B8%E6%88%8F%E6%95%B0%E6%8D%AE%E5%9C%A8%E6%9B%B4%E6%96%B0%E5%90%8E%E8%87%AA%E5%8A%A8%E9%80%9A%E7%9F%A5%E5%92%8C%E4%BF%9D%E5%AD%98)
+
 - 🪟 [让图片和控件适配屏幕](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E5%9B%BE%E7%89%87%E5%92%8C%E6%8E%A7%E4%BB%B6%E9%80%82%E9%85%8D%E5%B1%8F%E5%B9%95)
 
 - 📱 [从手机把游戏帧率传回电脑](https://github.com/Yokino337088/Revolution/wiki/从手机把游戏帧率传回电脑)

@@ -2,6 +2,8 @@ Welcome to the Revolution wiki!
 
 ## 模块目录
 
+- 🎮 **想让界面、声音和存档跟着同一份数据更新**，查看 RevModel 如何连起设置和退局。 [让游戏数据在更新后自动通知和保存](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E6%B8%B8%E6%88%8F%E6%95%B0%E6%8D%AE%E5%9C%A8%E6%9B%B4%E6%96%B0%E5%90%8E%E8%87%AA%E5%8A%A8%E9%80%9A%E7%9F%A5%E5%92%8C%E4%BF%9D%E5%AD%98)
+
 - 🪟 **想让背景、按钮和标题适应不同屏幕**，查看安全区、内容框和铺满策略怎么接线。 [《让图片和控件适配屏幕》](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E5%9B%BE%E7%89%87%E5%92%8C%E6%8E%A7%E4%BB%B6%E9%80%82%E9%85%8D%E5%B1%8F%E5%B9%95)
 
 - 📱 **想让电脑 Agent 通过 Wi-Fi 压测手机游戏并读回帧率**，查看手机主动接线、帧时间和系统指标的实测案例。 [《从手机把游戏帧率传回电脑》](https://github.com/Yokino337088/Revolution/wiki/从手机把游戏帧率传回电脑)
