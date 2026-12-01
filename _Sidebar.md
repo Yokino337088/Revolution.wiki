@@ -1,5 +1,7 @@
 [Wiki 首页](https://github.com/Yokino337088/Revolution/wiki/Home)
 
+- 🎚️ [让游戏状态驱动 Shader 参数](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E6%B8%B8%E6%88%8F%E7%8A%B6%E6%80%81%E9%A9%B1%E5%8A%A8Shader%E5%8F%82%E6%95%B0)
+
 - 🧭 [让 Codex 自动找到该用的技能](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9Codex%E8%87%AA%E5%8A%A8%E6%89%BE%E5%88%B0%E8%AF%A5%E7%94%A8%E7%9A%84%E6%8A%80%E8%83%BD)
 
 - 🎮 [让游戏数据在更新后自动通知和保存](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E6%B8%B8%E6%88%8F%E6%95%B0%E6%8D%AE%E5%9C%A8%E6%9B%B4%E6%96%B0%E5%90%8E%E8%87%AA%E5%8A%A8%E9%80%9A%E7%9F%A5%E5%92%8C%E4%BF%9D%E5%AD%98)
