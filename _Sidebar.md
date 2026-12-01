@@ -1,6 +1,7 @@
 [Wiki 首页](https://github.com/Yokino337088/Revolution/wiki/Home)
 
-- 🎚️ [让游戏状态驱动 Shader 参数](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E6%B8%B8%E6%88%8F%E7%8A%B6%E6%80%81%E9%A9%B1%E5%8A%A8Shader%E5%8F%82%E6%95%B0)
+- 📚 [框架使用说明](https://github.com/Yokino337088/Revolution/wiki/%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+  - 🎚️ [RevShader 使用说明](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E6%B8%B8%E6%88%8F%E7%8A%B6%E6%80%81%E9%A9%B1%E5%8A%A8Shader%E5%8F%82%E6%95%B0)
 
 - 🧭 [让 Codex 自动找到该用的技能](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9Codex%E8%87%AA%E5%8A%A8%E6%89%BE%E5%88%B0%E8%AF%A5%E7%94%A8%E7%9A%84%E6%8A%80%E8%83%BD)
 
