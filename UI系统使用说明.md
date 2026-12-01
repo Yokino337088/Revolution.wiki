@@ -787,8 +787,8 @@ RevUIAnim.StopAllOf(this);                                     // 停掉这个�
 ### 七、相关文档
 
 - [《UI 系统 · 架构解析》](https://github.com/Yokino337088/Revolution/blob/fd02de078e5db93d1e04bb30738a15ed257de71b/Revolution.Document/UI%E7%B3%BB%E7%BB%9F/UI%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%A7%A3%E6%9E%90.md) —— 设计论证：面板池策略、绑定机制、层级与遮罩的实现、为什么会复用
-- [《资源加载系统 · 使用说明》](https://github.com/Yokino337088/Revolution/blob/fd02de078e5db93d1e04bb30738a15ed257de71b/Revolution.Document/%E8%B5%84%E6%BA%90%E5%8A%A0%E8%BD%BD%E7%B3%BB%E7%BB%9F/%E8%B5%84%E6%BA%90%E5%8A%A0%E8%BD%BD%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md) —— 面板里加载图标的正确姿势（记得 Release）
-- [《公共 Mono 模块 · 使用说明》](https://github.com/Yokino337088/Revolution/blob/fd02de078e5db93d1e04bb30738a15ed257de71b/Revolution.Document/%E5%85%AC%E5%85%B1Mono%E6%A8%A1%E5%9D%97/%E5%85%AC%E5%85%B1Mono%E6%A8%A1%E5%9D%97%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md) —— 面板里要每帧跑的逻辑怎么写
+- [《资源加载系统 · 使用说明》](https://github.com/Yokino337088/Revolution/wiki/%E8%B5%84%E6%BA%90%E5%8A%A0%E8%BD%BD%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E) —— 面板里加载图标的正确姿势（记得 Release）
+- [《公共 Mono 模块 · 使用说明》](https://github.com/Yokino337088/Revolution/wiki/%E5%85%AC%E5%85%B1Mono%E6%A8%A1%E5%9D%97%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E) —— 面板里要每帧跑的逻辑怎么写
 - [文档总入口](https://yokino337088.github.io/Revolution/index.html) · [在线文档站](https://yokino337088.github.io/Revolution/)
 
 ---

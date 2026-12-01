@@ -517,6 +517,6 @@ public static class GameCommands
 
 ### Python / CLI 通用业务自动化（2026-10-19）
 
-仓库 `Automation/rev.py` 可列出并执行已注册 GM，使用场景 JSON 将任意业务组合成准备、操作、条件轮询、断言和清理，并生成逐轮报告。`RevGM.Execute` 为同步接口，跨帧业务完成必须用查询 GM 配合 `until` 判断。执行需要未暂停的 Editor Play；高危指令需要 CLI 全局 `--confirm`。完整命令和业务接入模板见 [通用自动化使用说明](https://github.com/Yokino337088/Revolution/blob/fd02de078e5db93d1e04bb30738a15ed257de71b/Revolution.Document/%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7/Revolution%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)。
+仓库 `Automation/rev.py` 可列出并执行已注册 GM，使用场景 JSON 将任意业务组合成准备、操作、条件轮询、断言和清理，并生成逐轮报告。`RevGM.Execute` 为同步接口，跨帧业务完成必须用查询 GM 配合 `until` 判断。执行需要未暂停的 Editor Play；高危指令需要 CLI 全局 `--confirm`。完整命令和业务接入模板见 [通用自动化使用说明](https://github.com/Yokino337088/Revolution/wiki/Revolution%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)。
 
 📚 [工程网页说明](https://yokino337088.github.io/Revolution/GM%E6%8C%87%E4%BB%A4/GM%E6%8C%87%E4%BB%A4%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.html) · [工程 Markdown](https://github.com/Yokino337088/Revolution/blob/main/Revolution.Document/GM%E6%8C%87%E4%BB%A4/GM%E6%8C%87%E4%BB%A4%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)

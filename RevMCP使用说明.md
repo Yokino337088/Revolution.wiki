@@ -282,7 +282,7 @@ RevRuntimeAutomation.Register("inventory.reset", () => bag.Clear());
 
 日常用内联计划或 `rev_mcp.py run -`，结果直接返回。显式截图领取后临时 PNG 立即删除，MCP 在本次响应中提供画面。只把用户明确要求的报告、截图和 GIF 导出到指定文档位置。导出避开 `Revolution.RevMCP/results/` 和 `Library/RevolutionAutomation/jobs`、`activity`、`screenshots`。
 
-活动窗口打开后才采集。窗口读完即删临时事件，关闭后停止采集。旧桥和后台请求临时文件在最后一次领取终态后删除。跨重载的 Test Runner 和旧 scenario 在完成并消费结果后清理。取消等待后用 `test.result` 领取仍在执行的测试结果。历史文件用 `storage.status` 预览，按 `storage.prune` 回收。 [缓存保留说明](https://github.com/Yokino337088/Revolution/blob/fd02de078e5db93d1e04bb30738a15ed257de71b/Revolution.Document/%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7/RevMCP%E5%86%85%E5%AD%98%E9%80%9A%E9%81%93%E4%B8%8E%E7%BC%93%E5%AD%98%E4%BF%9D%E7%95%99%E8%AF%B4%E6%98%8E.md)
+活动窗口打开后才采集。窗口读完即删临时事件，关闭后停止采集。旧桥和后台请求临时文件在最后一次领取终态后删除。跨重载的 Test Runner 和旧 scenario 在完成并消费结果后清理。取消等待后用 `test.result` 领取仍在执行的测试结果。历史文件用 `storage.status` 预览，按 `storage.prune` 回收。 [缓存保留说明](https://github.com/Yokino337088/Revolution/wiki/RevMCP%E5%86%85%E5%AD%98%E9%80%9A%E9%81%93%E4%B8%8E%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6%E6%B8%85%E7%90%86)
 
 报告优先采用计划中的 `reportDirectory`。相对路径从绑定工程的仓库根计算，也可以传项目内绝对路径。明确要求报告但未指定路径时，用 `report: true` 从 Unity 工程逐级查找已有 `文档`、`Docs` 或 `Documentation`，优先已有测试报告子目录。未找到时返回 `evidenceError` 和本次实际结果。
 

@@ -111,7 +111,7 @@ public static object Build(RevAutomationRequest request)
 | 游戏运行时的 GM 指令、点 UI、读运行时状态 | **RevCLI** | `runtime start` 后用 `game gm` / `game call` |
 | 长自动化测试、多步断言、要带截图和 GIF 的 HTML 报告 | **RevMCP** | `rev_run` |
 
-**按阶段划分。** RevGame 的编辑器和进出 Play 走 RevCLI，Play 中的游戏操作与断言走 RevMCP。两者的具体分工见 [RevCLI 与 RevMCP 怎么选](https://github.com/Yokino337088/Revolution/blob/fd02de078e5db93d1e04bb30738a15ed257de71b/Revolution.Document/%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7/RevCLI%E4%B8%8ERevMCP%E6%80%8E%E4%B9%88%E9%80%89.md)。
+**按阶段划分。** RevGame 的编辑器和进出 Play 走 RevCLI，Play 中的游戏操作与断言走 RevMCP。两者的具体分工见 [RevCLI 与 RevMCP 怎么选](https://github.com/Yokino337088/Revolution/wiki/RevCLI%E4%B8%8ERevMCP%E6%80%8E%E4%B9%88%E9%80%89)。
 
 Console 直接返回 Unity 保存的完整分页消息和源文件行列，可用 `--severity`、`--query` 和 `--offset` 筛选。若 `editor wait` 以非零退出，先读随附的本次会话诊断和 Console，修复后再重编，并用 `editor compilation` 核对新工单。
 
