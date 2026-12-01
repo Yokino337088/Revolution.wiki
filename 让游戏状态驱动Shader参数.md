@@ -1,8 +1,12 @@
 [框架使用说明](https://github.com/Yokino337088/Revolution/wiki/%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
-🎮 **想让一枚受击棋子闪一下，或者让转场背景慢慢亮起来，就用 RevShader 把 C# 算出的值交给这个对象的 Shader。** 两个物体可以用同一份材质，其中一个变色，另一个照常。对象回池（暂时收起来，下次接着用）时还能恢复原样。
+⚡ 十枚棋子共用一份材质，只让其中一枚受击变色。若整队跟着一起闪，先找出谁把某一枚的状态写成了全队默认值。
 
-📖 第一次接入，先跟着「从一个参数跑起来」做一遍。想看项目真怎么接，就读后面的 RevGame 战斗和剧情两个案例。代码里的方法和参数来自已经推送的版本。
+**状态归业务，画面归对象。谁接管参数，谁负责还原。**
+
+📖 毛泽东在《整顿党的作风》写道“有的放矢”。先确定目标对象与实际参数，每次提交都得对得上。 [篇目与出处](https://www.12371.cn/2021/02/01/ARTI1612139878347284.shtml)
+
+📖 先动手跑一个参数，再看战斗背景和剧情的真实代码。六段源码都注明了对应提交。
 
 ## 🧩 它解决什么问题，为什么放进框架
 
@@ -389,3 +393,5 @@ public void Release()
 | 改完属性块后想确认是否更快 | 在目标设备和管线上用同一画面、同样本量对照批次与整帧。属性块会影响 SRP Batcher（URP/HDRP 的一种渲染批处理机制），要实际比较。 |
 
 📌 要进项目时，从完整视图模板开始。Shader 的关键字、Pass、混合和深度写入仍按自己的材质与管线配置管理。 [C# 模板](https://github.com/Yokino337088/Revolution/blob/fee92688b6a8959acf2f053a054138923c7b9163/Skills/revolution-framework/templates/RevShaderFloatView.cs.txt) · [Skill 开发规范](https://github.com/Yokino337088/Revolution/blob/fee92688b6a8959acf2f053a054138923c7b9163/Skills/revolution-framework/references/revshader.md) · [框架使用说明源文档](https://github.com/Yokino337088/Revolution/blob/fee92688b6a8959acf2f053a054138923c7b9163/Revolution.Document/着色参数/RevShader使用说明.md) · [架构解析](https://github.com/Yokino337088/Revolution/blob/fee92688b6a8959acf2f053a054138923c7b9163/Revolution.Document/着色参数/RevShader架构解析.md)
+
+📚 需要完整接口与平台细节时，沿工程使用说明继续读。 [工程网页说明](https://yokino337088.github.io/Revolution/%E7%9D%80%E8%89%B2%E5%8F%82%E6%95%B0/RevShader%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.html) · [工程 Markdown](https://github.com/Yokino337088/Revolution/blob/main/Revolution.Document/%E7%9D%80%E8%89%B2%E5%8F%82%E6%95%B0/RevShader%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md)
