@@ -47,6 +47,7 @@
 - 📱 [从手机把游戏帧率传回电脑](https://github.com/Yokino337088/Revolution/wiki/从手机把游戏帧率传回电脑)
 
 - 🎨 [技术美术能力](https://github.com/Yokino337088/Revolution/wiki/技术美术能力)
+  - 🎬 [从分镜生成并验收角色展示](https://github.com/Yokino337088/Revolution/wiki/%E4%BB%8E%E5%88%86%E9%95%9C%E7%94%9F%E6%88%90%E5%B9%B6%E9%AA%8C%E6%94%B6%E8%A7%92%E8%89%B2%E5%B1%95%E7%A4%BA)
 
 - 📦 [RevAsset](https://github.com/Yokino337088/Revolution/wiki/RevAsset)
   - 🧭 [总论](https://github.com/Yokino337088/Revolution/wiki/RevAsset%E6%80%BB%E8%AE%BA)
