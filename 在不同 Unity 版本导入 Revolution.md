@@ -18,7 +18,15 @@
 | --- | --- | --- |
 | 2022.3.5f1 国际版 | 新工程通过 UPM 导入核心与扩展，并测试新输入键盘按住与释放。 | 本地编辑器返回 `2022.3.5f1 upm new`。 |
 | 2022.3.15f1c1 中国版 | RevGame 更新正式发行包，主动完整重编译。 | 本次请求对应 `finished=true`、`failed=false`，Console 错误为 0。 |
-| GitHub 托管 Unity 矩阵 | 国际版 2021.3 LTS、2022.3 和 Unity 6，独立导入发行版源码。 | [同一发行版的三组运行](https://github.com/Yokino337088/RevGame/actions/runs/47129114698) |
+| GitHub 托管 Unity 首轮矩阵 | 国际版 2022.3 和 Unity 6 通过；2021.3 检出帧时间 API 差异。 | [首轮的三组运行](https://github.com/Yokino337088/RevGame/actions/runs/47129114698) |
+| 时间戳补丁复验 | 2021.3 编译继续推进到编辑器程序集，查到了图集和固定画布接口差异。 | [补丁后的三组运行](https://github.com/Yokino337088/RevGame/actions/runs/47131244694) |
+| 最终矩阵 | 源码 `4136b8b`，对应 `a87ae88` 发行包。2021.3.45f1、2022.3.15f1 和 6000.0.62f1 三组通过。 | [最终的三组运行](https://github.com/Yokino337088/RevGame/actions/runs/47132893139) |
+
+🔎 **2021.3 采样使用它提供的原生时间戳。** 首轮报告 `FrameTiming.frameStartTimestamp` 在 2021.3 不存在。修复在该版本使用 `cpuTimePresentCalled` 对同一帧的采样去重。时间戳为零时保留缺样语义，2022.1 及以上继续使用帧开始时间戳。 [2021.3 编译失败证据](https://github.com/Yokino337088/RevGame/actions/runs/47129114698/job/144333739785) · [兼容修复](https://github.com/Yokino337088/Revolution/commit/bcf3f18)
+
+🧩 **图集按版本读取同一个字段。** 2021.3 从 `SpriteAtlasAsset` 读取 Include In Build，新版从 Importer 读取。旧引擎只有一种 V2 模式。Wiki 固定分辨率的 Game View 预设控制需要 2022.2 及以上的公开 `PlayModeWindow` API。旧版使用普通 Game View 画面采集。 [编辑器接口修复](https://github.com/Yokino337088/Revolution/commit/4136b8b)
+
+🧪 框架维护者可以在兼容性工作流中手动填写 Revolution `main` 上的完整源码 SHA，先验证候选，再把发行版本同步到业务工程。留空时读取 RevGame 的实际安装版本。
 
 ```mermaid
 flowchart LR
