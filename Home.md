@@ -2,7 +2,9 @@ Welcome to the Revolution wiki!
 
 ## 模块目录
 
-- 📚 **第一次用 Revolution 的模块**，从《框架使用说明》查 34 篇模块教程、设计取舍和 RevGame 逐行实践。 [框架使用说明](https://github.com/Yokino337088/Revolution/wiki/%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+- 📚 **第一次用 Revolution 的模块**，从《框架使用说明》查 35 篇模块教程、设计取舍和项目实践。 [框架使用说明](https://github.com/Yokino337088/Revolution/wiki/%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+
+- 🎬 **想让角色或界面从画外入场**，跟着 2D 和 3D 实拍从第一段代码写到换演员和烟测。 [演出系统](https://github.com/Yokino337088/Revolution/wiki/%E6%BC%94%E5%87%BA%E7%B3%BB%E7%BB%9F)
 
 - 🧭 **想让 AI 按一句需求自己找对技能**，看技能怎么接上编辑、真机、回归和 Wiki。 [让 Codex 自动找到该用的技能](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9Codex%E8%87%AA%E5%8A%A8%E6%89%BE%E5%88%B0%E8%AF%A5%E7%94%A8%E7%9A%84%E6%8A%80%E8%83%BD)
 
