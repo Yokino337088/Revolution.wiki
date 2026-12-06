@@ -30,6 +30,16 @@ sequenceDiagram
 
 📊 **性能取自同一个画布。** 先保证页面可见，再用 `web.frames.start` 和 `web.frames.stop` 读取绘制帧数、帧间隔 P95/P99 和慢帧。P95 是约 95% 的样本所在的帧时上限。窗口被隐藏、画布尺寸变化或溢出后，先看 `valid`，再决定这段数据能否用于比较。 [Revolution WebGL 帧采样](https://github.com/Yokino337088/Revolution/blob/704518239f1513ad73a72b3b6a7866efafa370a3/Skills/revolution-framework/references/webgl-delivery.md#浏览器页内开发桥)
 
+## 🧭 从自动开页开始一轮测试
+
+📄 **配对成功即可打开浏览器里的测试标签页。** 用 `web.tab.open` 取得 Edge 分配的 `tabId`，用 `web.tab.state` 读地址与加载状态。回到后台可设 `active: false`。同一套动作覆盖前进、后退、刷新、切换、移动、复制、固定、静音、缩放和分组。 [Microsoft Edge 可用接口](https://learn.microsoft.com/en-us/microsoft-edge/extensions/developer-guide/api-support) · [RevMCP 标签页命令表](https://github.com/Yokino337088/Revolution/tree/main/Plugin/edge#自动打开和管理标签页)
+
+🎮 **测试新页面前先绑定新文档。** 在扩展面板允许该网站的测试标签页自动绑定后，计划通过 `web.tab.bind` 访问加载完成的页面。使用 `waitFor: "revolution"` 会等到实际画布提供测试桥，随后 RevMCP 重读该页的 GM 和业务目录。重新加载会换掉旧文档，浏览器配对还可以继续关页、另开页或重新绑定。 [浏览器与文档的绑定实现](https://github.com/Yokino337088/Revolution/blob/main/Plugin/edge/background.js)
+
+🧹 **用开页回执中的 `tabId` 收尾。** 把 `web.tab.close` 放在 `finally`，测试失败也会回收本轮打开的页。关闭用户手动加入的已有页面时要在该步骤明确确认。换页绑定失败后，计划里的游戏清理步骤也要核对绑定结果，避免将 GM 发给先前的文档。 [开页到关页的完整计划](https://github.com/Yokino337088/Revolution/blob/main/Plugin/edge/README.md#自动打开和管理标签页)
+
+🧪 **回归核对了导航回执与重新绑定的顺序。** worker 接口用例跑过无绑定时开页、自动绑定授权网站、跨站跳转后拒绝未经授权的文档，以及关闭测试页后继续管理浏览器。RevMCP 计划用例核对换页后重新发现 GM、绑定失败时只回收本轮标签页、实际目录不允许时拒绝循环调用。 [worker 回归](https://github.com/Yokino337088/Revolution/blob/main/Plugin/tests/test_edge_worker.mjs) · [接线和计划回归](https://github.com/Yokino337088/Revolution/blob/main/Revolution.RevMCP/tests/test_edge_bridge.py)
+
 ## 🔧 成功、失败与重入
 
 🧩 **输入绑定和一次操作各有自己的收尾。** 扩展绑定时确认标签页和文档；每段输入结束时松开按键及触点。关闭、刷新或导航会撤销该文档的绑定。转发器为每笔请求保留同一个身份，只有确认已经领走才可删除回执。取消和超时仍指向原请求。 [浏览器文档绑定](https://github.com/Yokino337088/Revolution/blob/704518239f1513ad73a72b3b6a7866efafa370a3/Plugin/edge/background.js) · [本机转发实现](https://github.com/Yokino337088/Revolution/blob/704518239f1513ad73a72b3b6a7866efafa370a3/Revolution.RevMCP/revmcp/edge_bridge.py)
