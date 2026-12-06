@@ -29,6 +29,7 @@
     - [RevHotUpdate 资源热更新](https://github.com/Yokino337088/Revolution/wiki/RevHotUpdate%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [RevAsset 安全换版](https://github.com/Yokino337088/Revolution/wiki/%E8%B5%84%E6%BA%90%E7%83%AD%E6%9B%B4%E6%96%B0%E5%A6%82%E4%BD%95%E5%AE%89%E5%85%A8%E6%8D%A2%E7%89%88)
   - **自动化与验证**
+    - [在已有 Edge 标签页里测试 WebGL](https://github.com/Yokino337088/Revolution/wiki/%E5%9C%A8%E5%B7%B2%E6%9C%89Edge%E6%A0%87%E7%AD%BE%E9%A1%B5%E9%87%8C%E6%B5%8B%E8%AF%95WebGL)
     - [GM 指令](https://github.com/Yokino337088/Revolution/wiki/GM%E6%8C%87%E4%BB%A4%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [RevCLI 全链路开发与重启连接](https://github.com/Yokino337088/Revolution/wiki/RevCLI%E5%85%A8%E9%93%BE%E8%B7%AF%E5%BC%80%E5%8F%91%E4%B8%8E%E9%87%8D%E5%90%AF%E8%BF%9E%E6%8E%A5%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [RevCLI 优先工作流](https://github.com/Yokino337088/Revolution/wiki/RevCLI%E4%BC%98%E5%85%88%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
