@@ -30,7 +30,7 @@ flowchart LR
 
 ## 🪶 量成本也要量采样自己的成本
 
-源框架用 `Stopwatch.GetTimestamp()` 对同步工作计时，最多采 180 帧，每帧最多 96 个区段。**空闲时没有帧采样宿主。开启时写预分配数组，关闭后才排序、汇总与序列化。** 在发布构建里移除新增探针和采样服务。🧪 [计时器参考实现](https://github.com/dotnet/runtime/blob/main/src/libraries/System.Private.CoreLib/src/System/Diagnostics/Stopwatch.cs)
+源框架用 `Stopwatch.GetTimestamp()` 对同步工作计时，最多采 180 帧，每帧最多 96 个区段。**空闲时没有帧采样宿主。开启时写预分配数组，关闭后才排序、汇总与序列化。** 开发构建和启用隔离自动化的普通浏览器 WebGL 正式包包含这些探针。🧪 [计时器参考实现](https://github.com/dotnet/runtime/blob/main/src/libraries/System.Private.CoreLib/src/System/Diagnostics/Stopwatch.cs)
 
 ```mermaid
 sequenceDiagram
@@ -63,3 +63,8 @@ sequenceDiagram
 ## 🛠️ 接到项目里的下一步
 
 在能覆盖实际场景的大段入口加少量固定名称。逻辑同步触发画面代码时，表现作为子区段记录。🧭 已测比例较低时，先定位未归因时间，再加最小范围的探针。开发 Player 的远程调用沿现有 RevMCP 连接，驱动缺测时保留未知。 [帧归因命令与接入手册](https://github.com/Yokino337088/Revolution/blob/main/Skills/revolution-performance/references/frame-budget.md)
+## 🌐 WebGL 正式网页按需测
+
+先用已授权的 Edge 绑定正式网址，确认游戏快照显示 `isolated=true`。让画布保持可见，再按前文的 GM 或 `runtime.frame-budget` 动作测逻辑、画面准备和等待。隐藏再恢复会让本轮窗口作废，后台标签仍可做功能断言。
+
+需要浏览器绘制间隔时，另起一次 `web.frames.start` / `web.frames.stop`。更新 Revolution Edge 后可传 `measureGpu: true`，支持扩展的 WebGL 2 驱动会异步返回 Unity 回调提交的 GPU 指令用时。缺测保留空值，C# 区段、GPU 指令和浏览器合成的时间各有口径。用 `web.frames.cancel` 清理中断的采样。[框架接入提交](https://github.com/Yokino337088/Revolution/commit/137e9c097ce1f11ad7dea7d748ed1d011a474991)
