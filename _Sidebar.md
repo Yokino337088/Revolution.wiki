@@ -40,6 +40,7 @@
     - [Revolution 自动化工具](https://github.com/Yokino337088/Revolution/wiki/Revolution%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [选 RevCLI 还是 RevMCP](https://github.com/Yokino337088/Revolution/wiki/RevCLI%E4%B8%8ERevMCP%E6%80%8E%E4%B9%88%E9%80%89)
     - [独立 Player 构建与性能](https://github.com/Yokino337088/Revolution/wiki/%E7%8B%AC%E7%AB%8BPlayer%E6%9E%84%E5%BB%BA%E4%B8%8E%E6%80%A7%E8%83%BD%E8%87%AA%E5%8A%A8%E5%8C%96)
+    - [轻量帧归因](https://github.com/Yokino337088/Revolution/wiki/%E4%B8%8D%E7%94%A8Unity-Profiler%E5%AE%9A%E4%BD%8D%E6%B8%B8%E6%88%8F%E6%85%A2%E5%B8%A7)
     - [RevMCP 结果领取与清理](https://github.com/Yokino337088/Revolution/wiki/RevMCP%E5%86%85%E5%AD%98%E9%80%9A%E9%81%93%E4%B8%8E%E4%B8%B4%E6%97%B6%E6%96%87%E4%BB%B6%E6%B8%85%E7%90%86)
     - [拖动界面与比对画面](https://github.com/Yokino337088/Revolution/wiki/%E6%8B%96%E5%8A%A8%E7%95%8C%E9%9D%A2%E5%B9%B6%E8%AF%BB%E6%87%82%E7%94%BB%E9%9D%A2%E5%B7%AE%E5%BC%82)
 
