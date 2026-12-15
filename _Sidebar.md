@@ -18,7 +18,7 @@
     - [代码裁剪](https://github.com/Yokino337088/Revolution/wiki/%E4%BB%A3%E7%A0%81%E8%A3%81%E5%89%AA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [一键初始化](https://github.com/Yokino337088/Revolution/wiki/%E4%B8%80%E9%94%AE%E5%88%9D%E5%A7%8B%E5%8C%96%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
   - **场景、资源与表现**
-    - [演出系统](https://github.com/Yokino337088/Revolution/wiki/%E6%BC%94%E5%87%BA%E7%B3%BB%E7%BB%9F)
+    - [演出系统 · 卡片、布光与时域历史](https://github.com/Yokino337088/Revolution/wiki/%E6%BC%94%E5%87%BA%E7%B3%BB%E7%BB%9F)
     - [资源加载系统](https://github.com/Yokino337088/Revolution/wiki/%E8%B5%84%E6%BA%90%E5%8A%A0%E8%BD%BD%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [场景系统](https://github.com/Yokino337088/Revolution/wiki/%E5%9C%BA%E6%99%AF%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [UI 系统](https://github.com/Yokino337088/Revolution/wiki/UI%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
