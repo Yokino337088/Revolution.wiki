@@ -20,6 +20,7 @@
   - **场景、资源与表现**
     - [演出系统 · 卡片、布光与时域历史](https://github.com/Yokino337088/Revolution/wiki/%E6%BC%94%E5%87%BA%E7%B3%BB%E7%BB%9F)
     - [资源加载系统](https://github.com/Yokino337088/Revolution/wiki/%E8%B5%84%E6%BA%90%E5%8A%A0%E8%BD%BD%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+    - 📦 [Android 离线资源压缩与首次启动缓存](https://github.com/Yokino337088/Revolution/wiki/Android%E7%A6%BB%E7%BA%BF%E8%B5%84%E6%BA%90%E5%8E%8B%E7%BC%A9%E4%B8%8E%E9%A6%96%E6%AC%A1%E5%90%AF%E5%8A%A8%E7%BC%93%E5%AD%98)
     - [场景系统](https://github.com/Yokino337088/Revolution/wiki/%E5%9C%BA%E6%99%AF%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [UI 系统](https://github.com/Yokino337088/Revolution/wiki/UI%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [动作序列](https://github.com/Yokino337088/Revolution/wiki/%E5%8A%A8%E4%BD%9C%E5%BA%8F%E5%88%97%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
