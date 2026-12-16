@@ -13,6 +13,7 @@
     - [作用域系统](https://github.com/Yokino337088/Revolution/wiki/%E4%BD%9C%E7%94%A8%E5%9F%9F%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [对象池](https://github.com/Yokino337088/Revolution/wiki/%E5%AF%B9%E8%B1%A1%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [RevModel 数据模型](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E6%B8%B8%E6%88%8F%E6%95%B0%E6%8D%AE%E5%9C%A8%E6%9B%B4%E6%96%B0%E5%90%8E%E8%87%AA%E5%8A%A8%E9%80%9A%E7%9F%A5%E5%92%8C%E4%BF%9D%E5%AD%98)
+    - 🎛️ [画质与特效偏好如何跟随设备](https://github.com/Yokino337088/Revolution/wiki/画质与特效偏好如何跟随设备)
     - [服务定位器](https://github.com/Yokino337088/Revolution/wiki/%E6%9C%8D%E5%8A%A1%E5%AE%9A%E4%BD%8D%E5%99%A8%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [应用生命周期](https://github.com/Yokino337088/Revolution/wiki/%E5%BA%94%E7%94%A8%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [代码裁剪](https://github.com/Yokino337088/Revolution/wiki/%E4%BB%A3%E7%A0%81%E8%A3%81%E5%89%AA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
