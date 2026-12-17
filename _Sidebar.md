@@ -11,6 +11,7 @@
     - [状态机](https://github.com/Yokino337088/Revolution/wiki/%E7%8A%B6%E6%80%81%E6%9C%BA%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [事件系统](https://github.com/Yokino337088/Revolution/wiki/%E4%BA%8B%E4%BB%B6%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [作用域系统](https://github.com/Yokino337088/Revolution/wiki/%E4%BD%9C%E7%94%A8%E5%9F%9F%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+    - [等待真实就绪，为什么八步只用八个工单](https://github.com/Yokino337088/Revolution/wiki/HTTP%E7%AD%89%E5%BE%85%E4%B8%8E%E9%80%89%E5%85%B3%E5%B0%BE%E5%BB%B6%E8%BF%9F)
     - [旧回调醒来时，谁还有权改画面](https://github.com/Yokino337088/Revolution/wiki/%E5%BC%82%E6%AD%A5%E4%BA%A4%E4%BB%98-%E6%97%A7%E5%9B%9E%E8%B0%83%E8%BF%98%E8%83%BD%E6%94%B9%E7%94%BB%E9%9D%A2%E5%90%97)
     - [对象池](https://github.com/Yokino337088/Revolution/wiki/%E5%AF%B9%E8%B1%A1%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [RevModel 数据模型](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A9%E6%B8%B8%E6%88%8F%E6%95%B0%E6%8D%AE%E5%9C%A8%E6%9B%B4%E6%96%B0%E5%90%8E%E8%87%AA%E5%8A%A8%E9%80%9A%E7%9F%A5%E5%92%8C%E4%BF%9D%E5%AD%98)
