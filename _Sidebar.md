@@ -3,6 +3,8 @@
 - 📚 [框架使用说明](https://github.com/Yokino337088/Revolution/wiki/%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
   - 🧪 [在不同 Unity 版本导入 Revolution](https://github.com/Yokino337088/Revolution/wiki/%E5%9C%A8%E4%B8%8D%E5%90%8C%20Unity%20%E7%89%88%E6%9C%AC%E5%AF%BC%E5%85%A5%20Revolution)
   - 📦 [怎样在云端构建并统一发布框架](https://github.com/Yokino337088/Revolution/wiki/%E6%80%8E%E6%A0%B7%E5%9C%A8%E4%BA%91%E7%AB%AF%E6%9E%84%E5%BB%BA%E5%B9%B6%E7%BB%9F%E4%B8%80%E5%8F%91%E5%B8%83%E6%A1%86%E6%9E%B6)
+  - [CPU](https://github.com/Yokino337088/Revolution/wiki/%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#cpu)
+    - [⚡ 用单核空闲时间分片计算](https://github.com/Yokino337088/Revolution/wiki/%E2%9A%A1-%E7%94%A8%E5%8D%95%E6%A0%B8%E7%A9%BA%E9%97%B2%E6%97%B6%E9%97%B4%E5%88%86%E7%89%87%E8%AE%A1%E7%AE%97)
   - **基础与生命周期**
     - [日志系统](https://github.com/Yokino337088/Revolution/wiki/%E6%97%A5%E5%BF%97%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [计时器系统](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A1%E6%97%B6%E5%99%A8%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
