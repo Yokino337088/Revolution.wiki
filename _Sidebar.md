@@ -6,6 +6,7 @@
   - [CPU](https://github.com/Yokino337088/Revolution/wiki/%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#cpu)
     - [⚡ 用单核空闲时间分片计算](https://github.com/Yokino337088/Revolution/wiki/%E2%9A%A1-%E7%94%A8%E5%8D%95%E6%A0%B8%E7%A9%BA%E9%97%B2%E6%97%B6%E9%97%B4%E5%88%86%E7%89%87%E8%AE%A1%E7%AE%97)
     - [💓 编辑器心跳怎样移出游戏主线程](https://github.com/Yokino337088/Revolution/wiki/%F0%9F%92%93-%E7%BC%96%E8%BE%91%E5%99%A8%E5%BF%83%E8%B7%B3%E6%80%8E%E6%A0%B7%E7%A7%BB%E5%87%BA%E6%B8%B8%E6%88%8F%E4%B8%BB%E7%BA%BF%E7%A8%8B)
+    - [⏳ 有期限的预热怎样借用空闲时间](https://github.com/Yokino337088/Revolution/wiki/%E2%8F%B3-%E6%9C%89%E6%9C%9F%E9%99%90%E7%9A%84%E9%A2%84%E7%83%AD%E6%80%8E%E6%A0%B7%E5%80%9F%E7%94%A8%E7%A9%BA%E9%97%B2%E6%97%B6%E9%97%B4)
   - **基础与生命周期**
     - [日志系统](https://github.com/Yokino337088/Revolution/wiki/%E6%97%A5%E5%BF%97%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
     - [计时器系统](https://github.com/Yokino337088/Revolution/wiki/%E8%AE%A1%E6%97%B6%E5%99%A8%E7%B3%BB%E7%BB%9F%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
