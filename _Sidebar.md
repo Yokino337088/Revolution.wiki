@@ -62,6 +62,7 @@
 - 📱 [从手机把游戏帧率传回电脑](https://github.com/Yokino337088/Revolution/wiki/从手机把游戏帧率传回电脑)
 
 - 🎨 [技术美术能力](https://github.com/Yokino337088/Revolution/wiki/技术美术能力)
+  - [透明物体如何按原顺序分段提交](https://github.com/Yokino337088/Revolution/wiki/透明物体如何按原顺序分段提交)
   - [怎样测真实交火中的主相机与绘制分组](https://github.com/Yokino337088/Revolution/wiki/怎样测真实交火中的主相机与绘制分组)
   - 🖼️ [用 RevCLI 和 RevMCP 抓帧分析 Shader](https://github.com/Yokino337088/Revolution/wiki/%E7%94%A8-RevCLI-%E5%92%8C-RevMCP-%E6%8A%93%E5%B8%A7%E5%88%86%E6%9E%90-Shader)
   - 🎬 [从分镜生成并验收角色展示](https://github.com/Yokino337088/Revolution/wiki/%E4%BB%8E%E5%88%86%E9%95%9C%E7%94%9F%E6%88%90%E5%B9%B6%E9%AA%8C%E6%94%B6%E8%A7%92%E8%89%B2%E5%B1%95%E7%A4%BA)
