@@ -62,6 +62,7 @@
 - 📱 [从手机把游戏帧率传回电脑](https://github.com/Yokino337088/Revolution/wiki/从手机把游戏帧率传回电脑)
 
 - 🎨 [技术美术能力](https://github.com/Yokino337088/Revolution/wiki/技术美术能力)
+  - [怎样缓存字形正文和四向描边](https://github.com/Yokino337088/Revolution/wiki/怎样缓存字形正文和四向描边)
   - [保序网格怎样复用静态通道](https://github.com/Yokino337088/Revolution/wiki/保序网格怎样复用静态通道)
   - [如何校验战斗文字网格的字距与混合](https://github.com/Yokino337088/Revolution/wiki/如何校验战斗文字网格的字距与混合)
   - [怎样验证精灵转网格后的颜色与成本](https://github.com/Yokino337088/Revolution/wiki/怎样验证精灵转网格后的颜色与成本)
