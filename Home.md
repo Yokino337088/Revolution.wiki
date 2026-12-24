@@ -3,6 +3,7 @@ Welcome to the Revolution wiki!
 ## 模块目录
 
 - 📚 **第一次用 Revolution 的模块**，从《框架使用说明》查 35 篇模块教程、设计取舍和项目实践。 [框架使用说明](https://github.com/Yokino337088/Revolution/wiki/%E6%A1%86%E6%9E%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+- 📥 [RevBundleGroups 按需交付](https://github.com/Yokino337088/Revolution/wiki/RevBundleGroups-按需交付) 说明分包如何复用离线缓存并校验更新。
 - 📦 **做全资源离线游戏**，从加载页依赖开始，学会把发行包转成本地运行缓存。 [Android 离线资源压缩与首次启动缓存](https://github.com/Yokino337088/Revolution/wiki/Android%E7%A6%BB%E7%BA%BF%E8%B5%84%E6%BA%90%E5%8E%8B%E7%BC%A9%E4%B8%8E%E9%A6%96%E6%AC%A1%E5%90%AF%E5%8A%A8%E7%BC%93%E5%AD%98)
 
 - 🎬 **想让角色或界面从画外入场**，从 2D 和 3D 实拍学换演员，再用同一份 ShowTime 接入可拖动卡片、三点布光、时域历史和命令行。 [演出系统](https://github.com/Yokino337088/Revolution/wiki/%E6%BC%94%E5%87%BA%E7%B3%BB%E7%BB%9F)
